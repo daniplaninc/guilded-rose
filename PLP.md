@@ -1,0 +1,1 @@
+Diagnose, build safety net (Golden Master), introduce a seam, refactor incrementally
